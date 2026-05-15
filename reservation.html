@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Reservation Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #eee;
+    }
+
+
+    header {
+      background: #0b0b5c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header span {
+      color: orange;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      color: orange;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      width: 320px;
+      border: 2px solid #0b0b5c;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+
+    }
+
+    .box h3 {
+      background: #0b0b5c;
+      color: white;
+      padding: 10px;
+      border-radius: 8px 8px 0 0;
+      margin: -20px -20px 20px -20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+      transition: 0.3s;
+    }
+
+    input:hover,
+    select:hover {
+      border-color: #0b0b5c;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border: 2px solid orange;
+      box-shadow: 0 0 5px orange;
+    }
+
+    .bottom {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin: 40px;
+      flex-wrap: wrap;
+    }
+
+    .bottom select {
+      width: 200px;
+    }
+
+    button {
+      background: #0b0b5c;
+      color: white;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: orange;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="aboutus.html">About</a>
+      <a href="room.html">Room</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="reservation.html">Reservation</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="box">
+      <h3>PERSON INFORMATION</h3>
+
+      <label>Title</label>
+      <select>
+        <option>mr</option>
+        <select>
+          <label>First Name</label>
+          <input type="text" placeholder="Enter first name">
+
+          <label>Last Name</label>
+          <input type="text" placeholder="Enter last name">
+
+          <label>Email</label>
+          <input type="email" placeholder="Enter email">
+
+          <label>Nationality</label>
+          <input type="text" value="Rwanda">
+
+          <label>Passport Country</label>
+          <input type="text">
+
+          <label>Phone Number</label>
+          <input type="text" placeholder="07XXXXXXXX">
+    </div>
+    <div class="box">
+      <h3>RESERVATION INFORMATION</h3>
+
+      <label>Type Of Room</label>
+      <select>
+        <option>Single</option>
+        <option>Double</option>
+      </select>
+
+      <label>Bedding Type</label>
+      <select>
+        <option>Single Bed</option>
+        <option>Double Bed</option>
+      </select>
+
+      <label>No of Rooms</label>
+      <input type="number">
+
+      <label>Meal Type</label>
+      <select>
+        <option>Breakfast</option>
+        <option>Full Board</option>
+      </select>
+
+      <label>Check-In</label>
+      <input type="date">
+
+      <label>Check-Out</label>
+      <input type="date">
+    </div>
+
+  </div>
+  <div class="bottom">
+    <label>Payment Mode</label>
+    <select>
+      <option>Cash</option>
+      <option>Card</option>
+    </select>
+
+    <button>Submit</button>
+  </div>
+  <div
+    style="background-color: black;color: bisque;margin-left: 100pxpx;font-size: 80px;position: relative;left:0px ;width: 1280px; bottom: 15px">
+    <p class="copy">©2026 Fantastic Hotel.</p>
+  </div>
+</body>
+
+</html>
